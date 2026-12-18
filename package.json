@@ -2,9 +2,10 @@
   "name": "flow-sandbox",
   "version": "0.0.0",
   "private": true,
+  "type": "module",
   "description": "Throwaway fixture for testing the flow plugin. Fake content only.",
   "scripts": {
-    "test": "exit 0",
+    "test": "node --test",
     "lint": "exit 0"
   }
 }

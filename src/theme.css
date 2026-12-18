@@ -1,0 +1,15 @@
+:root,
+[data-theme='light'] {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+}
+
+[data-theme='dark'] {
+  --bg: #121212;
+  --fg: #f0f0f0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
