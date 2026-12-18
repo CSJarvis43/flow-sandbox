@@ -1,0 +1,17 @@
+name: ci
+on:
+  push:
+    branches: [trunk]
+  pull_request:
+jobs:
+  pass:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "always passes"
+  toggle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail while a FAIL file exists at the repo root
+        run: |
+          if [ -e FAIL ]; then echo "FAIL file present"; exit 1; fi
